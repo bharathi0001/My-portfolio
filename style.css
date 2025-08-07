@@ -326,19 +326,87 @@ section {
 }
 
 /* Media queries for responsiveness on smaller screens */
+
+@media(max-width:968px){
+    section{
+        padding: 8em 15%;
+    }
+    nav.btn{
+        display: none;
+    }
+    #menu{
+        display: block;
+    }
+    .links{
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 100%;
+        padding: 1em 3em;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        background: rgba(0, 0,  0, 0.9);
+        display: none;
+    }
+    .links a{
+        margin: 2em 0;
+        display: block;
+        font-size: 1.5rem;
+        color: white;
+    }
+    .links.active{
+        display: block;
+    }
+
+    #Home h1{
+        font-size: 4em;
+    }
+    #Home h3{
+        font-size: 2em;
+    }
+    #Home img{
+        width: 24vw;
+    }
+    #About{
+        flex-direction: column;
+    }
+    #About h1{
+        font-size: 3em;
+    }
+    #About ul{
+        font-size: 1rem;
+    }
+
+}
 @media (max-width: 768px) {
-    .box {
-        padding: 0.5em;
-        gap: 1em;
+    #Home h1{
+        font-size: 4em;
+    }
+    #Home h3{
+        font-size: 2em;
+    }
+    #Home img{
+        width: 32vw;
+    }
+    #About .Skills{
+        gap: 3em;
     }
 
-    .box h1 {
-        font-size: 1.5em;
+    #Services .header{
+        font-size: 3em;
+    }
+    #Contact.header{
+        font-size: 3em;
+    }
+    #Contact .input-box span{
+        font-size: 1.2em;
+    }
+    .input-box input{
+        padding: 0.5em 1em;
     }
 
-    .box img {
-        max-height: 150px;
-    }
 }
 
 @media (max-width: 480px) {
